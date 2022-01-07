@@ -4,7 +4,7 @@ Sometimes things don't work quite right.  These notes might help fix problems yo
 
 ## Python version
 
-VS Code allows you to switch Python environments very easily, so even if you already have one or more versions of Python installed on your laptop please install one of the recent versions from <https://www.python.org/>   Python3.9.9 is known to work well for all the examples, so i recommended.
+VS Code allows you to switch Python environments very easily, so even if you have one or more versions of Python installed on your laptop please install one of the recent versions from <https://www.python.org/>   Python3.9.9 is known to work well for all the examples, so is recommended.
 
 ## Default terminal
 
